@@ -102,6 +102,16 @@ The Jupyter notebook (`3I_ATLAS_research_notebook.ipynb`) runs a complete pipeli
 - **NASA 3I/ATLAS**: https://science.nasa.gov/solar-system/comets/3i-atlas/
 - **ESA/JWST 3I/ATLAS**: https://www.esa.int/ESA_Multimedia/Images/2025/08/Webb_observations_of_interstellar_comet_3I_ATLAS
 
+## Writing standard
+
+Text in this repository follows US English and month-first dates
+([ADR-007](https://github.com/PSadasivam/deep-space-portal/blob/main/docs/us-english-adr.md)). Code
+identifiers, quotations and cited titles keep their original spelling. Check new text with:
+
+```powershell
+python scripts\check_us_english.py
+```
+
 ## License & Attribution
 
 **Developer**: Prabhu Sadasivam
